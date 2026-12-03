@@ -1,5 +1,25 @@
 [
   {
+    "id": "47140004197",
+    "runNumber": 387,
+    "tag": "@DailyTest",
+    "ambiente": "certificacion",
+    "date": "2026-12-03T15:33:54Z",
+    "dateFormatted": "03/12/2026 15:33",
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0,
+    "status": "passed",
+    "branch": "main",
+    "commit": "b855410e1606ca0e74ccee7eb467570dad4b3282",
+    "commitShort": "b855410",
+    "actor": "MonoSama21",
+    "reportUrl": "https://MonoSama21.github.io/FE-frameworkbase-Playwright/reports/47140004197",
+    "actionsUrl": "https://github.com/MonoSama21/FE-frameworkbase-Playwright/actions/runs/47140004197"
+  },
+  {
     "id": "46872015689",
     "runNumber": 386,
     "tag": "@DailyTest",
@@ -978,25 +998,5 @@
     "actor": "MonoSama21",
     "reportUrl": "https://MonoSama21.github.io/FE-frameworkbase-Playwright/reports/38609281650",
     "actionsUrl": "https://github.com/MonoSama21/FE-frameworkbase-Playwright/actions/runs/38609281650"
-  },
-  {
-    "id": "38457026641",
-    "runNumber": 337,
-    "tag": "@DailyTest",
-    "ambiente": "certificacion",
-    "date": "2026-10-13T19:44:35Z",
-    "dateFormatted": "13/10/2026 19:44",
-    "total": 9,
-    "passed": 9,
-    "failed": 0,
-    "skipped": 0,
-    "duration": 7.841,
-    "status": "passed",
-    "branch": "main",
-    "commit": "b855410e1606ca0e74ccee7eb467570dad4b3282",
-    "commitShort": "b855410",
-    "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/FE-frameworkbase-Playwright/reports/38457026641",
-    "actionsUrl": "https://github.com/MonoSama21/FE-frameworkbase-Playwright/actions/runs/38457026641"
   }
 ]
